@@ -20,7 +20,17 @@
     <livewire:admin.login />
     <livewire:admin.register />
 
+    {{-- componente multi-file --}}
+    <livewire:componente_multi_file />
 
+    {{-- componente padrão com css e js --}}
+    <livewire:componente_com_css_e_js />
+
+    {{-- Componente usado para conversões --}}
+    <livewire:componente_para_converter />
+
+    {{-- componente legacy --}}
+    <livewire:componente_formato_legacy />
 
     @livewireScripts
 </body>
