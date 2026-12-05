@@ -14,7 +14,13 @@
 
     <p class="text-2x1 text-center mb-2">LABORATÓRIO DE COMPONENTES</p>
     <hr class="mb-2">
-    {{-- components --}}
+    
+    <livewire:counter />
+    <livewire:user.login />
+    <livewire:admin.login />
+    <livewire:admin.register />
+
+
 
     @livewireScripts
 </body>
