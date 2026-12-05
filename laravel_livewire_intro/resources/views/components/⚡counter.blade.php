@@ -12,7 +12,9 @@ new class extends Component
 };
 ?>
 
-<div>
+<div class="meu-componente">
+    <p class="meu-titulo">Estilo personalizado</p>
     <h1>Valor do componente <span style="color:red">{{ $count }}</span></h1>
-    <button wire:click="increment">Incrementar</button>
+    <button wire:click="increment" class="meu-botao">Incrementar</button>
+    <p onclick="consoleLog()">Clicar aqui</p>
 </div>

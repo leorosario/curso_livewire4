@@ -1,0 +1,23 @@
+/* meus estilos pessoais */
+
+.meu-componente {
+    margin: 10px;
+}
+
+.meu-titulo {
+    font-size: 22px;
+    color: blueviolet;
+}
+
+.meu-botao {
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.meu-botao:hover {
+    background-color: gray;
+    cursor: pointer;
+}
