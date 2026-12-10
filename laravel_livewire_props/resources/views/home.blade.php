@@ -16,6 +16,8 @@
 
     <livewire:meu-componente-bulk :info="$info" />
 
+    <livewire:meu-componente-data-binding />
+
     @livewireScripts
 </body>
 </html>
