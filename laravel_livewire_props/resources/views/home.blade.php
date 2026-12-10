@@ -14,6 +14,8 @@
 
     <livewire:meu-componente :id="$id" />
 
+    <livewire:meu-componente-bulk :info="$info" />
+
     @livewireScripts
 </body>
 </html>

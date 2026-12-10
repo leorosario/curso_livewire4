@@ -15,4 +15,19 @@ class MainController extends Controller
     {
         return view('home', ['id' => $id]);
     }
+
+    public function bulk()
+    {
+        // Dados para o componente inicial
+        $id = 1000;
+
+        // dados para o componente bulk
+        $info = [
+            'framework' => 'Laravel',
+            'package' => 'Livewire',
+            'version' => '4.x'
+        ];
+        
+        return view('home', compact('id', 'info'));
+    }
 }
