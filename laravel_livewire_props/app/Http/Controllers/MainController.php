@@ -8,6 +8,11 @@ class MainController extends Controller
 {
     public function index()
     {
-        return view('home');
+        return view('home', ['id' => '']);
+    }
+
+    public function show($id)
+    {
+        return view('home', ['id' => $id]);
     }
 }

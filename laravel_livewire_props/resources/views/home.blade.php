@@ -12,10 +12,7 @@
 </head>
 <body class="flex flex-col items-center justify-center h-screen bg-slate-900 text-white">
 
-    @php
-        $message = "Olá, este é um exemplo de mensagem passada para o componente";
-    @endphp
-    <livewire:meu-componente created_at="2000-12-25" :message="$message" value='teste' />    
+    <livewire:meu-componente :id="$id" />
 
     @livewireScripts
 </body>

@@ -4,3 +4,7 @@ use App\Http\Controllers\MainController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [MainController::class, 'index'])->name('home');
+
+Route::get('/show/{id}', [MainController::class, 'show'])->name('show');
+
+Route::livewire('/componente/{name}', 'meu-componente-dois')->name('componente-dois');
