@@ -10,3 +10,5 @@ Route::get('/show/{id}', [MainController::class, 'show'])->name('show');
 Route::livewire('/componente/{name}', 'meu-componente-dois')->name('componente-dois');
 
 Route::get('/bulk', [MainController::class, 'bulk'])->name('bulk');
+
+Route::get('/counter', [MainController::class, 'counter'])->name('counter');
