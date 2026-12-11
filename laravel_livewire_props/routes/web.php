@@ -12,3 +12,5 @@ Route::livewire('/componente/{name}', 'meu-componente-dois')->name('componente-d
 Route::get('/bulk', [MainController::class, 'bulk'])->name('bulk');
 
 Route::get('/counter', [MainController::class, 'counter'])->name('counter');
+
+Route::livewire('/todo', 'todo-list')->name('todo-list');
